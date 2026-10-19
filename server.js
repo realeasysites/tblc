@@ -37,6 +37,11 @@ function serveHome(req, res, next) {
 }
 app.get(['/', '/index.html'], serveHome);
 
+// Admin dashboard (password-only login) — mounted before the public static
+// files so /admin always asks for the password first.
+app.use('/admin/api', adminAuth, adminRouter);
+app.use('/admin', adminAuth, express.static(path.join(__dirname, 'public/admin')));
+
 // Public site
 app.use(express.static(path.join(__dirname, 'public'), { extensions: ['html'] }));
 
@@ -45,8 +50,6 @@ app.use('/api', quotesRouter);
 app.use('/api', applyRouter);
 
 // Admin dashboard (protected)
-app.use('/admin/api', adminAuth, adminRouter);
-app.use('/admin', adminAuth, express.static(path.join(__dirname, 'public/admin')));
 
 app.get('/healthz', (req, res) => res.json({ ok: true }));
 

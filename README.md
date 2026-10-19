@@ -26,7 +26,7 @@ cp .env.example .env
 ```
 
 Open `.env` and set:
-- `ADMIN_USER` / `ADMIN_PASSWORD` — the login for `/admin`.
+- `ADMIN_PASSWORD` — the password for `/admin` (8+ characters; no username needed). Optional `SESSION_SECRET`.
 - (Optional) SMTP settings if you want an email every time someone submits
   the quote form. Leave blank to skip — leads are always saved either way.
 
@@ -37,8 +37,8 @@ npm start
 ```
 
 - Website: http://localhost:3000
-- Admin dashboard: http://localhost:3000/admin (browser will prompt for the
-  username/password you set in `.env`)
+- Admin dashboard: http://localhost:3000/admin (log in with the
+  `ADMIN_PASSWORD` you set in `.env` — password only)
 
 The database is a single file at `db/tblc.db`, created automatically the
 first time the server runs. Back this file up occasionally (or export leads
@@ -130,7 +130,7 @@ tblc-website/
 ├── db/
 │   └── database.js         # SQLite schema + connection
 ├── lib/
-│   ├── adminAuth.js         # HTTP Basic Auth for /admin
+│   ├── adminAuth.js         # Password-only login for /admin
 │   └── mailer.js            # optional email-on-new-lead
 ├── routes/
 │   ├── quotes.js            # POST /api/quote (public)
