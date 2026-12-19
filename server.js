@@ -37,6 +37,12 @@ function serveHome(req, res, next) {
 }
 app.get(['/', '/index.html'], serveHome);
 
+// Running on this server means the real backend is on: tell the pages so.
+// (The static file public/js/config.js says "demo" for free static deploys.)
+app.get('/js/config.js', (req, res) => {
+  res.type('application/javascript').set('Cache-Control', 'no-cache').send("window.SITE_MODE = 'live';\n");
+});
+
 // Admin dashboard (password-only login) — mounted before the public static
 // files so /admin always asks for the password first.
 app.use('/admin/api', adminAuth, adminRouter);

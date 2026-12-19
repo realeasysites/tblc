@@ -15,6 +15,46 @@ A website + lead-capture backend for Two Brothers Lawn Care LLC (Saco, ME).
   default until you add SMTP details).
 - Basic spam protection: a honeypot field + rate limiting on the form.
 
+## Two ways to deploy (template v2)
+
+One codebase, two modes. Build every new site from this template.
+
+### 1. Demo / pitch site: free Render **Static Site**
+
+Prospects get the full site. The quote and application forms show a success
+message, and `/admin` is a working demo dashboard with sample leads.
+Anything they submit shows up in that dashboard (only in their own browser
+tab; nothing is saved or sent anywhere). It costs $0, uses no free instance
+hours and never spins down.
+
+- New -> Static Site, pick the repo
+- Build Command: `node scripts/build-static.js`
+- Publish Directory: `dist`
+- Environment variable (optional): `SITE_URL` = the site's address, for link previews
+
+Edit the sample leads at the top of `public/js/demo-mode.js` to fit each trade.
+
+### 2. Paying client: **Web Service** on Starter with a disk
+
+The real backend: leads are saved in a database, emailed to the owner and
+listed in the password-protected `/admin` dashboard.
+
+- New -> Web Service, same repo
+- Build Command: `npm install`, Start Command: `npm start`
+- Instance type: **Starter** (not Free)
+- Add a **Disk**: mount path `/var/data`, size 1 GB
+- Environment variables:
+  - `DB_PATH` = `/var/data/leads.db` (**required**, or leads are wiped on every deploy)
+  - `ADMIN_PASSWORD`, `SESSION_SECRET`
+  - `NOTIFY_EMAIL` = the owner's email (comma-separate several)
+  - `RESEND_API_KEY` (from resend.com) and `EMAIL_FROM` once the client's domain is verified in Resend
+
+When this server runs the site, `/js/config.js` answers `live` automatically,
+so the demo code switches itself off. Nothing to edit by hand.
+
+Once the paid web service is up and the domain points to it, delete or suspend
+the static demo.
+
 ## Quick start (local)
 
 Requires [Node.js](https://nodejs.org) 18 or newer.

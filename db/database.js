@@ -5,8 +5,16 @@
 const path = require('path');
 const Database = require('better-sqlite3');
 
-const DB_PATH = path.join(__dirname, 'tblc.db');
+// On Render, set DB_PATH to a file on a persistent disk (e.g. /var/data/leads.db).
+// Without a disk, the file lives on the service's temporary filesystem and is
+// wiped on every deploy and restart.
+const fs = require('fs');
+const DB_PATH = process.env.DB_PATH || path.join(__dirname, 'tblc.db');
+fs.mkdirSync(path.dirname(DB_PATH), { recursive: true });
 const db = new Database(DB_PATH);
+if (!process.env.DB_PATH && process.env.RENDER) {
+  console.warn('WARNING: DB_PATH is not set. Leads are saved to temporary storage and will be lost on the next deploy or restart. Add a disk and set DB_PATH.');
+}
 
 db.pragma('journal_mode = WAL');
 
