@@ -1,0 +1,9 @@
+{"repo":"../../ernestos-boxing","port":4707,
+ "admin_login":"/admin","admin_pages":["/admin"],"admin_gets":["/api/admin/signups","/api/admin/status"],
+ "seed":[
+  {"url":"/api/signup","json":{"name":"Marcus Bell","phone":"(207) 555-0158","email":"marcus.bell@example.com","program":"Adult boxing","experience":"Never boxed","message":"Want to try the free first class this week. Do I need my own gloves?"}},
+  {"url":"/api/signup","json":{"name":"Angela Ruiz","phone":"(207) 555-0136","email":"","program":"Youth boxing (8+)","experience":"Never boxed","message":"Signing up my son, he's 11. What days are youth classes?"}},
+  {"url":"/api/signup","json":{"name":"Hannah Doyle","phone":"","email":"hdoyle@example.com","program":"Women's class","experience":"Some experience","message":"Did kickboxing for a year. Looking for a women's class on weeknights."}},
+  {"url":"/api/signup","json":{"name":"Chris Tardif","phone":"(207) 555-0192","email":"ctardif@example.com","program":"Veterans & active duty","experience":"Some experience","message":"Army vet, interested in the veterans program."}},
+  {"url":"/api/signup","json":{"name":"Devon Price","phone":"(207) 555-0171","email":"","program":"Open gym / day pass","experience":"Competitive / sparring","message":"In town for a week, looking to get some rounds of sparring in."}}
+ ]}
