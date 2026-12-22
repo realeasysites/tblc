@@ -1,0 +1,73 @@
+{
+ "repo": "../../gabbymore",
+ "port": 4706,
+ "admin_login": "/admin/login",
+ "admin_pages": [
+  "/admin"
+ ],
+ "admin_gets": [
+  "/api/instagram/gabby",
+  "/api/instagram/mo"
+ ],
+ "seed": [
+  {
+   "url": "/lead",
+   "json": {
+    "kind": "value",
+    "agent": "gabby",
+    "name": "Laura Bennett",
+    "phone": "(585) 555-0144",
+    "address": "18 Linden Ave, Pittsford",
+    "timeline": "This spring"
+   }
+  },
+  {
+   "url": "/lead",
+   "json": {
+    "kind": "buy",
+    "agent": "mo",
+    "name": "Kevin & Sam Ortiz",
+    "phone": "(585) 555-0129",
+    "budget": "$300k\u2013$375k",
+    "timeline": "3\u20136 months",
+    "message": "First-time buyers. Want 3 bed in Webster or Penfield, good schools."
+   }
+  },
+  {
+   "url": "/lead",
+   "json": {
+    "kind": "sell",
+    "agent": "either",
+    "name": "Diane Russo",
+    "phone": "(585) 555-0187",
+    "email": "drusso@example.com",
+    "message": "Downsizing from a 4-bed colonial in Fairport. Want to know what it would list for."
+   }
+  },
+  {
+   "url": "/lead",
+   "json": {
+    "kind": "value",
+    "agent": "either",
+    "name": "Tom Walsh",
+    "phone": "(585) 555-0102",
+    "address": "240 Latta Rd, Greece",
+    "timeline": "Just curious"
+   }
+  },
+  {
+   "url": "/lead",
+   "json": {
+    "kind": "hello",
+    "agent": "gabby",
+    "name": "Megan Price",
+    "phone": "",
+    "email": "megan.price@example.com",
+    "message": "Relocating from Buffalo for work in June. Can we set up a call?"
+   }
+  }
+ ],
+ "strip": [
+  "<div class=\"warn\">.*?</div>\\s*"
+ ]
+}

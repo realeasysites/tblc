@@ -1,0 +1,10 @@
+{"repo":"../../laundryloungeme","port":4705,"env":{"ADMIN_USER":"admin"},
+ "admin_login":"/admin/login","admin_pages":["/admin/"],
+ "admin_gets":["/admin/api/stats","/admin/api/leads","/admin/api/bookings"],
+ "seed":[
+  {"url":"/api/inquiry","json":{"name":"Nicole Fecteau","phone":"(207) 555-0168","email":"nfecteau@example.com","inquiry_type":"residential-pickup","address":"42 Benton Ave, Winslow","message":"Family of 5, looking for weekly pickup and drop-off of wash & fold."}},
+  {"url":"/api/inquiry","json":{"name":"Greg Hamel","phone":"(207) 555-0147","email":"greg@kennebecgrill.example.com","business_name":"Kennebec Grill","inquiry_type":"commercial-account","address":"Main St, Waterville","message":"Need aprons, towels and kitchen linens done twice a week. Can you quote a commercial account?"}},
+  {"url":"/api/inquiry","json":{"name":"Beth Michaud","phone":"(207) 555-0112","email":"","inquiry_type":"dry-cleaning","message":"Do you do wedding dresses?"}},
+  {"url":"/api/booking","json":{"name":"Chris Roy","phone":"(207) 555-0193","email":"croy@example.com","service_type":"wash-dry-fold","dropoff_date":"2026-12-28","dropoff_window":"morning","address":"","notes":"About 3 bags"}},
+  {"url":"/api/booking","json":{"name":"Airbnb Host - China Lake","phone":"(207) 555-0175","email":"host@example.com","business_name":"China Lake Rentals","service_type":"commercial","dropoff_date":"2026-12-29","dropoff_window":"afternoon","notes":"Sheets and towels from 4 units"}}
+ ]}

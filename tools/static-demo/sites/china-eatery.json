@@ -1,0 +1,9 @@
+{"repo":"../../china-eatery","port":4703,
+ "admin_login":"/admin/login","admin_pages":["/admin"],"admin_gets":["/admin/api/orders","/admin/api/messages"],
+ "seed":[
+  {"url":"/api/orders","json":{"name":"Paul Hebert","phone":"(207) 555-0142","pickup":"ASAP","notes":"Extra duck sauce please","items":[{"id":"appetizers-crab-rangoon","option":1,"qty":1},{"id":"lo-mein-chicken-lo-mein","option":1,"qty":1},{"id":"fried-rice-roast-pork-fried-rice","option":1,"qty":1}]}},
+  {"url":"/api/orders","json":{"name":"Tina Morin","phone":"(207) 555-0178","pickup":"6:15 PM","notes":"","items":[{"id":"appetizers-egg-rolls","option":1,"qty":2},{"id":"soup-hot-and-sour-soup","option":0,"qty":1},{"id":"chow-mein-chicken-chow-mein","option":1,"qty":1}]}},
+  {"url":"/api/orders","json":{"name":"Jason Gagne","phone":"(207) 555-0103","pickup":"5:30 PM","notes":"Dumplings steamed","items":[{"id":"appetizers-fried-or-steamed-dumplings","option":1,"qty":1},{"id":"lo-mein-shrimp-lo-mein","option":1,"qty":2}]}},
+  {"url":"/api/messages","json":{"name":"Rachel Dion","phone":"(207) 555-0155","email":"rdion@example.com","topic":"Large / party order","message":"Can you do a party order for 25 people on Jan 10th? Mostly lo mein, rangoons and egg rolls."}},
+  {"url":"/api/messages","json":{"name":"Steve Leclerc","phone":"","email":"sleclerc@example.com","topic":"Menu question","message":"Is the hot and sour soup vegetarian?"}}
+ ]}

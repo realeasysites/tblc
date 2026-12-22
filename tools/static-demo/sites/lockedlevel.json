@@ -1,0 +1,8 @@
+{"repo":"../../lockedlevel","port":4701,"start":"node server.js",
+ "admin_login":"/admin/login","admin_pages":["/admin"],"admin_gets":["/admin/api/leads","/admin/login/status"],
+ "seed":[
+  {"url":"/api/quote","json":{"name":"Brian Lavoie","phone":"(603) 555-0148","email":"blavoie@example.com","town":"Rochester, NH","project_type":"Bathroom remodel","message":"Full gut of a 1970s bathroom. Want a walk-in tile shower instead of the tub."}},
+  {"url":"/api/quote","json":{"name":"Jen Caron","phone":"(603) 555-0172","email":"","town":"Dover, NH","project_type":"Kitchen backsplash","message":"Subway tile backsplash, about 30 sq ft. Hoping for spring."}},
+  {"url":"/api/quote","json":{"name":"Mark Fortin","phone":"(207) 555-0133","email":"mfortin@example.com","town":"Sanford, ME","project_type":"Floor tile","message":"Large-format porcelain in the entry and laundry room."}},
+  {"url":"/api/quote","json":{"name":"Alyssa Roy","phone":"(603) 555-0119","email":"alyssa.roy@example.com","town":"Somersworth, NH","project_type":"Shower / tub surround","message":"Replace a cracked fiberglass surround with tile."}}
+ ]}

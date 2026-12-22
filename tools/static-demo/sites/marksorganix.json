@@ -1,0 +1,13 @@
+{"repo":"../../marksorganix","port":4704,
+ "copy":[["public","/"]],
+ "public_pages":["/","/menu","/learn","/privacy"],
+ "admin_login":"/admin/login","admin_pages":["/admin"],
+ "admin_gets":["/admin/api/summary","/admin/api/patients","/admin/api/orders","/admin/api/club","/admin/api/settings"],
+ "seed":[
+  {"url":"/api/patient","json":{"name":"Derek Pelletier","phone":"(207) 555-0151","email":"derek.p@example.com","contact_pref":"text","card_path":"maine","card_state":"ME","card_number":"DEMO-4471","card_exp":"08/2027","veteran":true,"first_visit":"curbside","heard_from":"Google","interests":"Flower, tinctures","club_optin":true,"attest":true}},
+  {"url":"/api/patient","json":{"name":"Carol Nadeau","phone":"(207) 555-0124","email":"","contact_pref":"call","card_path":"need","first_visit":"in_store","heard_from":"Friend","interests":"Edibles for sleep","club_optin":false,"attest":true}},
+  {"url":"/api/patient","json":{"name":"Shawn Bouchard","phone":"(603) 555-0196","email":"sbouchard@example.com","contact_pref":"text","card_path":"visiting","card_state":"NH","card_number":"DEMO-9012","card_exp":"03/2027","first_visit":"not_sure","heard_from":"Facebook","interests":"Pre-rolls","club_optin":true,"attest":true}},
+  {"url":"/api/order","json":{"name":"Derek Pelletier","phone":"(207) 555-0151","contact_pref":"text","returning":true,"items":"1/8 of the house hybrid, 2 pre-rolls","pickup":"curbside","pickup_when":"later","pickup_time":"Today around 4:30","car":"Gray Tacoma","attest":true}},
+  {"url":"/api/order","json":{"name":"Lisa Theriault","phone":"(207) 555-0139","contact_pref":"call","returning":true,"items":"Sleep gummies (10 pk) and a CBD tincture","pickup":"in_store","pickup_when":"asap","attest":true}},
+  {"url":"/api/club","json":{"name":"Amanda Cyr","phone":"(207) 555-0117","email":"amanda.cyr@example.com"}}
+ ]}

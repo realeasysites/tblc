@@ -1,0 +1,8 @@
+{"repo":"../../house-of-nails","port":4702,
+ "admin_login":"/admin","admin_pages":["/admin"],"admin_gets":["/api/admin/leads"],
+ "seed":[
+  {"url":"/api/inquiry","json":{"name":"Kayla Bergeron","phone":"(207) 555-0161","email":"kayla.b@example.com","occasion":"Bridal party","party_size":"6","event_date":"2027-05-15","time_pref":"Morning","message":"Bride plus 5 bridesmaids, gel manis and pedis the morning of the wedding."}},
+  {"url":"/api/inquiry","json":{"name":"Monica Pratt","phone":"(207) 555-0127","email":"","occasion":"Birthday","party_size":"4","event_date":"2027-02-06","time_pref":"Afternoon","message":"My daughter's 16th. Four girls, pedicures."}},
+  {"url":"/api/inquiry","json":{"name":"Danielle Ouellette","phone":"(207) 555-0184","email":"dani.o@example.com","occasion":"Girls’ night","party_size":"5","event_date":"2027-01-22","time_pref":"Evening","message":"Any chance of a Friday evening slot for 5?"}},
+  {"url":"/api/inquiry","json":{"name":"Erin Coffin","phone":"(207) 555-0109","email":"ecoffin@example.com","occasion":"Work or team outing","party_size":"8","event_date":"2027-03-05","time_pref":"No preference","message":"Team appreciation day, 8 people. Can we pay on one bill?"}}
+ ]}
