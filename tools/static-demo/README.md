@@ -11,6 +11,8 @@ the full site plus a dashboard full of sample leads, no server needed.
 4. `python3 -I check.py <repo>/demo 8800 '#formId'` tests the form and dashboard.
 5. Commit `demo/` on a `static-demo` branch and create a Render **Static Site**:
    branch `static-demo`, build command `echo "static demo"`, publish directory `demo`.
+   Then move it into the **Pitch Demos (Free)** environment of the Real Easy Sites
+   project on Render (Move existing services).
 
 When the client pays: deploy `main` as a Web Service on Starter with a disk,
 and suspend the static demo.
